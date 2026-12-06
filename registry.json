@@ -1,1 +1,22 @@
-{"codes":{"WO7-00000":{"activated":"2026-11-23","collection":"THE WORLD OF SE7EN","color":"BLACK","meaning":"Power","product":"DEMO PIECE — NOT A REAL SALE","url":"https://theworldofse7enapparel.com/store"}},"updated":"2026-11-23","version":1}
+{
+ "codes": {
+  "WO7-00000": {
+   "activated": "2026-11-23",
+   "collection": "THE WORLD OF SE7EN",
+   "color": "BLACK",
+   "meaning": "Power",
+   "product": "DEMO PIECE — NOT A REAL SALE",
+   "url": "https://theworldofse7enapparel.com/store"
+  },
+  "WO7-00001": {
+   "activated": "2026-12-06",
+   "collection": "BEAST MODE",
+   "color": "YELLOW",
+   "meaning": "Cheerful",
+   "product": "WO7 BEAST MODE TEE",
+   "url": "https://theworldofse7enapparel.com/store/p/wo7-beast-mode-tee-1"
+  }
+ },
+ "updated": "2026-12-06",
+ "version": 1
+}
